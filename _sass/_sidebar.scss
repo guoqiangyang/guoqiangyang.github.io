@@ -276,7 +276,7 @@
   margin: 20px auto 0;
   text-align: center;
 
-  /* 桌面端与左侧个人信息对齐 */
+  /* 桌面端与左侧个人资料对齐 */
   @include breakpoint($large) {
     margin-left: 0;
     margin-right: 0;
@@ -295,12 +295,33 @@
     background: #fff;
   }
 
+  /* 提示文字的共同样式 */
   figcaption {
-    margin: 6px 0 0;
-    color: $text-color;
-    font-family: $sans-serif;
-    font-size: 14px;
-    line-height: 1.5;
+    margin: 8px 0 0;
+    color: #0b1f3a;
+    line-height: 1.4;
+    text-align: center;
     white-space: normal;
+  }
+
+  /* 英文：圆润、加粗的手写字体 */
+  figcaption[lang="en"] {
+    font-family:
+      "Comic Sans MS",
+      "Comic Neue",
+      cursive;
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  /* 中文：站酷快乐体 */
+  figcaption[lang="zh-CN"] {
+    font-family:
+      "ZCOOL KuaiLe",
+      "KaiTi",
+      "STKaiti",
+      cursive;
+    font-size: 16px;
+    font-weight: 400;
   }
 }
