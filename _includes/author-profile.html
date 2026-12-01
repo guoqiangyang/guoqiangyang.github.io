@@ -611,23 +611,39 @@
 
   </div>
   <!-- 个人主页二维码 -->
+</div>
+
+<!-- 个人主页二维码：根据页面语言切换文字 -->
+{% if is_zh %}
+  {% assign qr_lang = "zh-CN" %}
+  {% assign qr_caption = "请保存，方便记住我！" %}
+  {% assign qr_hint = "点击保存主页二维码" %}
+  {% assign qr_alt = "杨国强个人主页二维码" %}
+{% else %}
+  {% assign qr_lang = "en" %}
+  {% assign qr_caption = "Save this QR code to remember me!" %}
+  {% assign qr_hint = "Click to save my homepage QR code" %}
+  {% assign qr_alt = "QR code for Guoqiang Yang's homepage" %}
+{% endif %}
+
 <figure class="author__qr">
   <a
     href="{{ '/images/Guoqiang_Yang_Homepage_QR.png' | relative_url }}?download=1"
     download="Guoqiang_Yang_Homepage_QR.png"
-    title="点击保存主页二维码"
-    aria-label="保存个人主页二维码"
+    target="_self"
+    title="{{ qr_hint | escape }}"
+    aria-label="{{ qr_hint | escape }}"
   >
     <img
       src="{{ '/images/Guoqiang_Yang_Homepage_QR.png' | relative_url }}"
-      alt="杨国强个人主页二维码"
+      alt="{{ qr_alt | escape }}"
       width="164"
       height="164"
     >
   </a>
 
-  <figcaption lang="zh-CN">
-    请保存，方便记住我！
+  <figcaption lang="{{ qr_lang }}">
+    {{ qr_caption | escape }}
   </figcaption>
 </figure>
 
