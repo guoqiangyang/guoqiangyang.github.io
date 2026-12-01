@@ -268,3 +268,39 @@
     display: none;
   }
 }
+/* 个人主页二维码 */
+.author__qr {
+  display: block;
+  width: 164px;
+  max-width: 100%;
+  margin: 20px auto 0;
+  text-align: center;
+
+  /* 桌面端与左侧个人信息对齐 */
+  @include breakpoint($large) {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  a {
+    display: block;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border-radius: 0;
+    background: #fff;
+  }
+
+  figcaption {
+    margin: 6px 0 0;
+    color: $text-color;
+    font-family: $sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: normal;
+  }
+}
