@@ -13,9 +13,9 @@ lang: zh-CN
 
 我目前是**上海交通大学**的一名博士研究生，师从[戴琼海教授](https://media.au.tsinghua.edu.cn/cn/info/1009/1112.htm)（中国工程院院士）和[陈一彤助理教授](https://icisee.sjtu.edu.cn/jiaoshiml/336.html)。
 
-我的主要研究兴趣包括**光学神经网络**和**深度学习**。
+我的主要研究兴趣包括**光学神经网络**，**深度学习**和**多模态大模型**。
 
-我正在努力探索光学神经网络的奥秘。😄😄😄
+我正在努力探索光计算的奥秘。😄😄😄
 
 <span class="anchor" id="news"></span>
 
@@ -32,13 +32,19 @@ lang: zh-CN
 
 # 📝 代表性学术论文
 
-1. **[How nanophotonics can drive optical computing toward practical applications](https://www.nature.com/articles/s41565-026-02264-4)**（共同第一作者、学生第一作者）<br>
+**[How nanophotonics can drive optical computing toward practical applications](https://www.nature.com/articles/s41565-026-02264-4)**（共同第一作者、学生第一作者）<br>
    Yitong Chen<sup>†</sup>, **Guoqiang Yang**<sup>†</sup>, Tao Yan, Chunyang Tang, Jiamin Wu, and Qionghai Dai.<br>
-   **Nature Nanotechnology**, 2026.
+   ***Nature Nanotechnology***, 2026.
 
-2. **[Photonic computing chips under the speed-complexity trade-off](https://www.jos.ac.cn/en/article/doi/10.1088/1674-4926/26020065)**（共同第一作者）<br>
+**[Photonic computing chips under the speed-complexity trade-off](https://www.jos.ac.cn/en/article/doi/10.1088/1674-4926/26020065)**（共同第一作者）<br>
    Xinyue Sun<sup>†</sup>, **Guoqiang Yang**<sup>†</sup>, Yitong Chen, and Guangtao Zhai.<br>
    *Journal of Semiconductors*, 2026.
+
+**[SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing](https://arxiv.org/abs/2612.02106)**（第一作者）<br>
+   *Preprint*, 2026.
+
+**A Microwave Diagnostic Method for Electron Density Distribution in Strongly Refracted Plasmas**<br>
+   *IEEE Transactions on Plasma Science*, 2025.
 
 <span class="anchor" id="honors-and-awards"></span>
 
