@@ -21,9 +21,9 @@ Hello!👋👋👋
 
 I am a Ph.D. student at Shanghai Jiao Tong University, under the supervision of [Prof. Qionghai Dai](https://media.au.tsinghua.edu.cn/cn/info/1009/1112.htm)(Academician of the Chinese Academy of Engineering) and [Ass.Prof. Yitong Chen](https://icisee.sjtu.edu.cn/jiaoshiml/336.html).
 
-My research interest includes Optical neural networks and Deep learning. 
+My research interest includes Optical neural networks, Deep learning and Multimodal large language models. 
 
-I am working hard to explore the mysteries of Optical neural networks. 😄😄😄
+I am working hard to explore the mysteries of Optical computing. 😄😄😄
 
 # 🔥 News
 
