@@ -40,9 +40,6 @@ lang: zh-CN
    Xinyue Sun<sup>†</sup>, **Guoqiang Yang**<sup>†</sup>, Yitong Chen, and Guangtao Zhai.<br>
    *Journal of Semiconductors*, 2026.
 
-**[SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing](https://arxiv.org/abs/2612.02106)**（第一作者）<br>
-   *Preprint*, 2026.
-
 **A Microwave Diagnostic Method for Electron Density Distribution in Strongly Refracted Plasmas**<br>
    *IEEE Transactions on Plasma Science*, 2025.
 
