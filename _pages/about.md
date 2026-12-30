@@ -28,7 +28,7 @@ I am working hard to explore the mysteries of Optical computing. 😄😄😄
 # 🔥 News
 
 - *2026.12.30*: 🎉 Our project received funding from SJTU and the Zizhu Xiaomiao Fund under the **Student Proof-of-Concept Program**!
-- *2026.12.30*: 🎉 Thrilled and honored to receive the **SJTU–Zizhu Science and Technology Innovation Seed Scholarship (上交-紫竹科创播种奖学金)**!
+- *2026.12.30*: 🎉 Thrilled and honored to receive the **Science and Technology Innovation Seed Scholarship (科创播种计划奖学金)**!
 - *2026.09.28*: 🎉 Thrilled and honored to receive the **National Scholarship for Doctoral Students（博士生国家奖学金）**!
 - *2026.09.13*: ⚡ Our work was covered by [**People's Daily（人民日报）**](https://www.peopleapp.com/column/30053131990-500007695594).
 - *2026.09.12*: ⚡ Our work was covered by [**XinHua Net（新华网）**](http://sh.xinhuanet.com/20260912/6c176bdbffc64eb1a23f68d94df17c5b/c.html).
