@@ -27,6 +27,7 @@ I am working hard to explore the mysteries of Optical computing. 😄😄😄
 
 # 🔥 News
 
+- *2026.12.30*: 🎉 Our **Spatial Optoelectronic Computing Processor** project was selected for both [**SJTU's Student Proof-of-Concept Grant**](https://si.sjtu.edu.cn/content/news-detail?menuIds=2,8,18&params=8dc4852f38564113a88f1cbaad31eced) (Category B) and the [**SJTU–Zizhu Science and Technology Innovation Seed Scholarship**](https://si.sjtu.edu.cn/content/news-detail?menuIds=2,8,18&params=9e62d83c99f84533be927fc618a8ba40) (Tier B)!
 - *2026.09.28*: 🎉 Thrilled and honored to receive the **National Scholarship for Doctoral Students（博士生国家奖学金）**!
 - *2026.09.13*: ⚡ Our work was covered by [**People's Daily（人民日报）**](https://www.peopleapp.com/column/30053131990-500007695594).
 - *2026.09.12*: ⚡ Our work was covered by [**XinHua Net（新华网）**](http://sh.xinhuanet.com/20260912/6c176bdbffc64eb1a23f68d94df17c5b/c.html).
@@ -51,6 +52,7 @@ I am working hard to explore the mysteries of Optical computing. 😄😄😄
 
 # 🏆 Honors and Awards
 
+- **Science and Technology Innovation Seed Scholarship** (Tier B), Shanghai Jiao Tong University and the Zizhu Seedlings Fund, *2026.12*.
 - **National Scholarship***(&yen;30,000)*, Ministry of Education of China, *2026.10*.
 - **National Scholarship***(&yen;8,000)*, Ministry of Education of China, *2023.10*.
 - **National Scholarship***(&yen;8,000)*, Ministry of Education of China, *2022.10*.
@@ -64,6 +66,10 @@ I am working hard to explore the mysteries of Optical computing. 😄😄😄
 - First Prize Scholarship*(1%)*, Xidian University, *2023.10*.
 - First Prize Scholarship*(1%)*, Xidian University, *2022.10*.
 - Outstanding Volunteer of the 14th National Games, Xi'an, China, *2021.10*.
+
+# 🔬 Research Projects
+
+- **Spatial Optoelectronic Computing Processor** (Project Lead), funded by Shanghai Jiao Tong University's 2026 Student Proof-of-Concept Grant (Category B).
 
 # 📖 Educations
 - *2024.09 - now*, Ph.D. Student, Computer Science and Technology, School of Computer Science, Shanghai Jiao Tong University. 
